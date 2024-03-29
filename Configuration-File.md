@@ -26,6 +26,7 @@ Can be set to true or false to change whether the player HUD is displayed or not
 
 **DebugMode** \
 Can be set to true or false to enable or disable on screen debug output for FPS counter and GPU clock speed.
+
 ![debug_mode](https://github.com/grimdoomer/Halo-2-HD/assets/15973121/d9ffe6e6-4e3a-4cbd-8e14-c6fb1aaad075)
 
 **SetHddSpeed** \
