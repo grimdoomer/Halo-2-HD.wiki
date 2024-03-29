@@ -24,7 +24,7 @@ Can be set to true or false to change whether the player HUD is displayed or not
 
 **DebugMode** \
 Can be set to true or false to enable or disable on screen debug output for FPS counter and GPU clock speed.
-![](/_Images/debug_output.png)
+![](/_Images/debug_mode.png)
 
 **SetHddSpeed** \
 Can be set to true or false to enable changing the HDD transfer speed. Changing the HDD transfer speed will improve loading times and help reduce texture and geometry pop-in issues in-game. This setting can be used on any BIOS image and is primarily for people who aren't running a BIOS image that increases the HDD transfer speed.
