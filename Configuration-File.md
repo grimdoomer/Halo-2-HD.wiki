@@ -60,11 +60,9 @@ when enabling overclocking:
   1.0 console as well.
 
 3. If possible attach a temperature probe to the GPU heatsink and monitor the temperature
-  while adjusting overclocking settings to ensure your cooling is adequate.
-  
+  while adjusting overclocking settings to ensure your cooling is adequate.<br>  
   Please keep in mind that **THE ORIGINAL XBOX DOES NOT HAVE A BUILT IN TEMPERATURE PROBE IN/ON THE GPU!!!!!**
-  This means that the GPU temperature shown by ALL HOMEBREW APPLICATIONS IS INCORRECT!!!!!
-
+  This means that the GPU temperature shown by ALL HOMEBREW APPLICATIONS IS INCORRECT!!!!!<br><br>
   The only way to get accurate GPU temperature is to attach a temperature probe yourself.
 
 All values for setting the GPU clock and fan speed overrides have been set to reasonable defaults.
