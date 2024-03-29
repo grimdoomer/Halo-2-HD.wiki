@@ -1,41 +1,41 @@
 The hd_config.ini file has a number of settings that can be configured to your liking. Below is an explanation of each setting and what it does.
 
-**Enable1080iSupport** \
+### Enable1080iSupport
 Can be set to true or false to enable or disable 1080i support. This allows you to keep 1080i video mode enabled on the console and have the patch ignore this video mode. When set to false 1080i will always be ignored regardless of the video settings set on the console, and the next highest resolution enabled will be used instead.
 
-**Enable720pSupport** \
+### Enable720pSupport
 Can be set to true or false to enable or disable 720p support. This allows you to keep 720p video mode enabled on the console and have the patch ignore this video mode. When set to false 720p will always be ignored regardless of the video settings set on the console, and the next highest resolution enabled will be used instead.
 
-**DisableAnamorphicScaling** \
+### DisableAnamorphicScaling
 Can be set to true or false, when set to true disables the anamorphic scaling effect that is applied when the widescreen video setting is enabled on the console. Anamorphic scaling will cause the video output to appear "compressed" or "squished" horizontally. It's recommended to leave this enabled to disable the effect.
 
 ![anamorphic_scaling](https://github.com/grimdoomer/Halo-2-HD/assets/15973121/6cbe4c11-9053-41b0-a348-b9c1887f24fd)
 
 
-**DisableAtmosphericFog** \
+### DisableAtmosphericFog
 Can be set to true or false. When set to true atmospheric fog will not be rendered and may provide a slight increase to FPS. This will affect the visual appearance of things like water and ambient fog.
 
-**FieldOfView** \
+### FieldOfView
 Floating point number that sets the horizontal field of view for the game camera. The default field of view is 70 degrees.
 
-**SplitScreenFavor** \
+### SplitScreenFavor
 Integer value that determines how the screen is divided when playing in split screen mode (multiplayer or single player). Possible values are 1 for horizontal split or 2 for vertical split (default).
 
-**DisableHud** \
+### DisableHud
 Can be set to true or false to change whether the player HUD is displayed or not. Setting to true will disable the player HUD.
 
-**DebugMode** \
+### DebugMode
 Can be set to true or false to enable or disable on screen debug output for FPS counter and GPU clock speed.
 
 ![debug_mode](https://github.com/grimdoomer/Halo-2-HD/assets/15973121/d9ffe6e6-4e3a-4cbd-8e14-c6fb1aaad075)
 
-**SetHddSpeed** \
+### SetHddSpeed
 Can be set to true or false to enable changing the HDD transfer speed. Changing the HDD transfer speed will improve loading times and help reduce texture and geometry pop-in issues in-game. This setting can be used on any BIOS image and is primarily for people who aren't running a BIOS image that increases the HDD transfer speed.
 
-**HddSpeed** \
+### HddSpeed
 Integer value that controls the HDD transfer speed, valid values are 0 - 5. This setting is only used when **SetHddSpeed** is set to true and controls the UDMA transfer speed of the HDD. **In order to use UDMA 4 or 5 you must have an 80-pin IDE cable**. The stock 40-pin cable (or any aftermarket 40-pin IDE cable) will not be capable of transfer speeds at UDMA 4 or higher, and will result in the game failing to read data and crashing. If **HddSpeed** is set to a value that exceeds the maximum transfer speed of your HDD it will be capped to the the highest transfer speed your HDD supports.
 
-**OverclockGPU** \
+### OverclockGPU
 Can be set to true or false to enable or disable (default) GPU overclocking. Overclocking your GPU can result in system instability or permanent damage if you do not
 understand the risks. Please read the following information carefully in order to prevent
 permanent damage to your console. The GPU overclocking options have been set with default values
@@ -95,7 +95,7 @@ You also acknowledge that:
 
 The v1.6 consoles are known to have better GPUs that can overclock higher than the earlier revision consoles. For the best experience I recommend enabling overclocking and fine tuning the overclocking values for your console. If your console fails to overclock to 300Mhz (**GPUClockStep** = 36) I would highly recommend finding another console that can hold a stable overclock at 300Mhz. Anything above 300Mhz is even better but may not provide a significant increase in performance.
 
-**GPUClockStep** \
+### GPUClockStep
 Integer value that controls the "step" value for how the GPU clock frequency is calculated. You can use the following
 equation to calculate the expected clock frequency based on the step value:
 
@@ -112,13 +112,13 @@ of 20-30 minutes before making additional changes.
 The best test is one that will put the most stress on the GPU, increasing this value and then idling at 
 the main menu doesn't mean it's stable. 
 
-**EnableFanSpeedOverride** \
+### EnableFanSpeedOverride
 If set to true the stock fan speed will be overridden using the fan speed value below. If you try to enable
 GPU overclocking and disable the fan speed override the fans will be forced to max to protect your Xbox
 from yourself, who clearly didn't read the warnings above. Fan speed override will only take effect if
 GPU overclocking is enabled. If you don't want GPU overclocking but do want fan speed increased while playing
 you should change the settings in your dashboard/BIOS instead.
 
-**FanSpeedValue** \
+### FanSpeedValue
 Integer value from 10 to 100 that represents the speed the fans should be set to (in percent). Ex: 75 = 75% speed.
 The default fan speed the console runs with is 10%.
