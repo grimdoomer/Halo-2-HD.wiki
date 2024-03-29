@@ -8,7 +8,7 @@ Can be set to true or false to enable or disable 720p support. This allows you t
 
 **DisableAnamorphicScaling** \
 Can be set to true or false, when set to true disables the anamorphic scaling effect that is applied when the widescreen video setting is enabled on the console. Anamorphic scaling will cause the video output to appear "compressed" or "squished" horizontally. It's recommended to leave this enabled to disable the effect.
-![](/_Images/anamorphic_scaling.png)
+![](/_images/anamorphic_scaling.png)
 
 **DisableAtmosphericFog** \
 Can be set to true or false. When set to true atmospheric fog will not be rendered and may provide a slight increase to FPS. This will affect the visual appearance of things like water and ambient fog.
