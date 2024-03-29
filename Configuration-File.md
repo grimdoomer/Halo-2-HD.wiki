@@ -8,7 +8,9 @@ Can be set to true or false to enable or disable 720p support. This allows you t
 
 **DisableAnamorphicScaling** \
 Can be set to true or false, when set to true disables the anamorphic scaling effect that is applied when the widescreen video setting is enabled on the console. Anamorphic scaling will cause the video output to appear "compressed" or "squished" horizontally. It's recommended to leave this enabled to disable the effect.
-![](/_images/anamorphic_scaling.png)
+
+![anamorphic_scaling](https://github.com/grimdoomer/Halo-2-HD/assets/15973121/6cbe4c11-9053-41b0-a348-b9c1887f24fd)
+
 
 **DisableAtmosphericFog** \
 Can be set to true or false. When set to true atmospheric fog will not be rendered and may provide a slight increase to FPS. This will affect the visual appearance of things like water and ambient fog.
@@ -24,7 +26,7 @@ Can be set to true or false to change whether the player HUD is displayed or not
 
 **DebugMode** \
 Can be set to true or false to enable or disable on screen debug output for FPS counter and GPU clock speed.
-![](/_Images/debug_mode.png)
+![debug_mode](https://github.com/grimdoomer/Halo-2-HD/assets/15973121/d9ffe6e6-4e3a-4cbd-8e14-c6fb1aaad075)
 
 **SetHddSpeed** \
 Can be set to true or false to enable changing the HDD transfer speed. Changing the HDD transfer speed will improve loading times and help reduce texture and geometry pop-in issues in-game. This setting can be used on any BIOS image and is primarily for people who aren't running a BIOS image that increases the HDD transfer speed.
