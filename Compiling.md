@@ -1,6 +1,6 @@
 Compiling the Halo 2 HD patch requires the following tools to perform:
 - [XboxImageXploder](https://github.com/grimdoomer/XboxImageXploder)
-- [XePatcher v2.8]()
+- [XePatcher v2.9](http://icode4.coffee/files/XePatcher_2.9.zip)
 
 ## Step 1: Expanding the xbe file
 The first step is to create a new code segment in the clean Halo 2 xbe file. This can be done with XboxImageXploder using the following command:
@@ -18,7 +18,7 @@ The HD patch is expecting the .hacks code segment address and offset to match th
 ```
 
 ## Step 2: Compiling and applying the patch
-Next the patch file can be compiled using XePatcher and applied to the expanded xbe file. You'll need XePatcher 2.8 or newer, older versions will not work. The patch file can be compiled and applied using the following command:
+Next the patch file can be compiled using XePatcher and applied to the expanded xbe file. You'll need XePatcher 2.9 or newer, older versions will not work. The patch file can be compiled and applied using the following command:
 
 `
 XePatcher.exe" -p ".\src\halo2_hd_patches.asm" -proc x86 -bin <expanded xbe file> -o <output xbe file>
