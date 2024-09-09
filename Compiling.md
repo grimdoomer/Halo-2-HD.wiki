@@ -21,7 +21,7 @@ The HD patch is expecting the .hacks code segment address and offset to match th
 Next the patch file can be compiled using XePatcher and applied to the expanded xbe file. You'll need XePatcher 2.9 or newer, older versions will not work. The patch file can be compiled and applied using the following command:
 
 `
-XePatcher.exe" -p ".\src\halo2_hd_patches.asm" -proc x86 -bin <expanded xbe file> -o <output xbe file>
+XePatcher.exe" -p <halo2_hd_patches.asm> -proc x86 -bin <expanded xbe file> -o <output xbe file>
 `
 
-Where `<expanded xbe file>` is the xbe file produce in step 1, and `<output xbe file>` is the file path of the patched xbe that will be output. The output xbe file path must be different from the expanded xbe file path. If any errors occurred during compilation they will be printed out and must be fixed. If no errors are printed then the patch was compiled and applied successfully.
+Where `<halo2_hd_patches.asm>` is the full file path to the halo2_hd_patches.asm file, `<expanded xbe file>` is the xbe file produce in step 1, and `<output xbe file>` is the file path of the patched xbe that will be output. The output xbe file path must be different from the expanded xbe file path. If any errors occurred during compilation they will be printed out and must be fixed. If no errors are printed then the patch was compiled and applied successfully.
