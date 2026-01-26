@@ -9,7 +9,7 @@ Can be set to true or false to enable or disable 720p support. This allows you t
 ### DisableAnamorphicScaling
 Can be set to true or false, when set to true disables the anamorphic scaling effect that is applied when the widescreen video setting is enabled on the console. Anamorphic scaling will cause the video output to appear "compressed" or "squished" horizontally. It's recommended to leave this enabled to disable the effect.
 
-![anamorphic_scaling](https://github.com/grimdoomer/Halo-2-HD/assets/15973121/6cbe4c11-9053-41b0-a348-b9c1887f24fd)
+<img width="717" height="960" alt="anamorphic_scaling" src="https://github.com/user-attachments/assets/2fd8404c-3832-4e18-b0f3-e424d4a9b8c1" />
 
 
 ### DisableAtmosphericFog
