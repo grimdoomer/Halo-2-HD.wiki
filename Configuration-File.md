@@ -27,7 +27,7 @@ Can be set to true or false to change whether the player HUD is displayed or not
 ### DebugMode
 Can be set to true or false to enable or disable on screen debug output for FPS counter and GPU clock speed.
 
-![debug_mode](https://github.com/grimdoomer/Halo-2-HD/assets/15973121/d9ffe6e6-4e3a-4cbd-8e14-c6fb1aaad075)
+<img width="1280" height="720" alt="debug_mode" src="https://github.com/user-attachments/assets/800a62ce-d908-4976-8af1-fa81bcfc008b" />
 
 ### SetHddSpeed
 Can be set to true or false to enable changing the HDD transfer speed. Changing the HDD transfer speed will improve loading times and help reduce texture and geometry pop-in issues in-game. This setting can be used on any BIOS image and is primarily for people who aren't running a BIOS image that increases the HDD transfer speed.
